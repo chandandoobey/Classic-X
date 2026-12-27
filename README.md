@@ -2,13 +2,13 @@
 
 **iPhone-inspired design. Native Gboard intelligence. A keyboard built around fluid motion.**
 
-Classic X is a personal Gboard Morphe customization project, evolving from simple light/dark themes into a tailored Android keyboard experience. The latest delivered prototype is **V10.9** (27 December 2026). This repository is a design and development showcase, not an official Google or Apple product.
+Classic X is a personal Gboard Morphe customization project, evolving from simple light/dark themes into a tailored Android keyboard experience. The latest delivered prototype is **V10.9** (27 December 2026). This repository is a design and development showcase, not an official Google or Apple product. The current themes are Classic Light, Ivory, Classic Dark and Midnight OLED; an all-keyboard Liquid Glass theme is not currently available.
 
 ## Highlights
 
 | Feature | Experience |
 | --- | --- |
-| Liquid Glass design | Classic Light, Ivory, Classic Dark and Midnight OLED; rounded keys, restrained frosted surfaces, soft shadows, clear typography and automatic system appearance switching. |
+| Classic appearance | Classic Light, Ivory, Classic Dark and Midnight OLED; rounded keys, soft shadows, clear typography and automatic system appearance switching. |
 | iPhone-inspired layout | Rectangular 123 and Return keys, balanced emoji/spacebar widths, lowercase space label, custom Shift/Delete/Return, no unwanted punctuation keys or wallpaper. |
 | Bottom controls | iPhone-inspired outline globe and microphone, carefully reduced bottom spacing, native Pixel Rambler voice interaction. |
 | Predictive strip | Hides when idle, returns when typing, with adaptive upward letter transitions, unchanged letters preserved and feedback when a suggestion is selected. |
@@ -24,11 +24,11 @@ Classic X is a personal Gboard Morphe customization project, evolving from simpl
 
 Every animation below is an inline, looping GIF converted from an original simulated project preview. Tap the accompanying MP4 link for the full-quality original. The previews illustrate interaction and visual design, not independently verified physical-device performance.
 
-### 1. Native Rambler, now in Liquid Glass
+### 1. Native Rambler with frosted controls
 
 The microphone and globe become wider frosted Done and Cancel controls during recording. The timer gently morphs into place, leaving the native glow clear in the middle; light and dark modes use restrained, readable colours.
 
-![Classic X 10.9: Liquid Glass Rambler controls and selective editing, light and dark](Classic-X-10.9-Preview.gif)
+![Classic X 10.9: Frosted Rambler controls and selective editing, light and dark](Classic-X-10.9-Preview.gif)
 
 [Full V10.9 animation](Classic-X-10.9-Preview.mp4)
 
