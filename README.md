@@ -20,21 +20,63 @@ Classic X is a personal Gboard Morphe customization project, evolving from simpl
 | Sounds and haptics | Configurable sound profiles (Classic, Soft, Bright and Muted); seven adjustable feedback categories. |
 | Personalization | Adjustable island width, pill/text scale, Minimal/Smooth/Expressive motion, live previews, optional word count, adjustable glow position, backup/import of customization settings. |
 
-## Animation gallery
+## Experience Classic X
 
-The following are **simulated project previews**, not claims of physical-device performance. Earlier concepts are included to show the design evolution; the latest design intentionally uses softer, less distracting colour.
+Every animation below is an inline, looping GIF converted from an original simulated project preview. Tap the accompanying MP4 link for the full-quality original. The previews illustrate interaction and visual design, not independently verified physical-device performance.
 
-| Preview | What it illustrates |
+### 1. Native Rambler, now in Liquid Glass
+
+The microphone and globe become wider frosted Done and Cancel controls during recording. The timer gently morphs into place, leaving the native glow clear in the middle; light and dark modes use restrained, readable colours.
+
+![Classic X 10.9: Liquid Glass Rambler controls and selective editing, light and dark](Classic-X-10.9-Preview.gif)
+
+[Full V10.9 animation](Classic-X-10.9-Preview.mp4)
+
+### 2. AI Writing and Frosted Review
+
+The pencil-and-sparkles shortcut is always available when the toolbar is visible. Review fades the keyboard out and brings a frosted comparison panel into its space. Step through changes, view the original or current sentence, and return to the keyboard with a smooth transition. V10.9 adds individual Keep/Reject decisions and a Result preview before Apply.
+
+![Frosted Review keyboard transition and comparison tabs](Classic-X-10.8-Review.gif)
+
+[Full V10.8 Review animation](Classic-X-10.8-Review.mp4)
+
+### 3. An island that feels part of the keyboard
+
+The capsule grows with the message, uses a soft frosted appearance, fades back out, and can be resized. V10.7.1 increased the pill, text and icon scale by 40% by default. Its chosen proportions established the basis for later work.
+
+![V10.7.1 increased island proportions and sizing options](Classic-X-10.7.1-Pill.gif)
+
+[Full Pill preview](Classic-X-10.7.1-Pill.mp4)
+
+### 4. Dock & Frost: less colour, more focus
+
+The approved V10.7 design moved the timer beside the checkmark and used a neutral frosted capsule for transcription and AI feedback. This lets the native Rambler animation take centre stage. The secondary waveform and rotating border were removed.
+
+![V10.7 Dock and Frost interaction](Classic-X-10.7-Dock-Frost.gif)
+
+[Full Dock & Frost preview](Classic-X-10.7-Dock-Frost.mp4)
+
+### 5. Contextual editing and expressive status
+
+The Live Island shows selection, word counts, copy/cut/paste, undo/redo, transcription, AI progress and inline comparisons. Early expressive colours were later refined into subtle accents.
+
+![Live Island V10.5 editing and status animations](Classic-X-10.5-Live-Island.gif)
+
+[Full V10.5 Live Island preview](Classic-X-10.5-Live-Island.mp4)
+
+## The design evolution
+
+These historical concepts capture the explorations that led to the current design. Some earlier colours and effects were intentionally retired rather than carried into V10.9.
+
+| **Living Island, V10.6** | **Four Rambler directions** |
 | --- | --- |
-| [V10.9 — Rambler and selective corrections](Classic-X-10.9-Preview.mp4) | Wide frosted Cancel/Done pills, timer morphing, and keep/reject corrections. Light/dark. |
-| [V10.8 — Frosted Review](Classic-X-10.8-Review.mp4) | Keyboard fades into a review panel; Changes, Original, Current tabs and animated return. |
-| [V10.7.1 — Pill proportions](Classic-X-10.7.1-Pill.mp4) | Larger capsule, text and icons; 140% default scale. |
-| [V10.7 — Dock & Frost](Classic-X-10.7-Dock-Frost.mp4) | Timer docked beside Done, neutral frosted capsule and subtle animation. |
-| [Four Rambler design directions](Rambler-Four-Designs.mp4) | Frost, Hairline, Dock and Reveal; the chosen Dock + Frost direction. |
-| V10.6 — Living Island (preview transfer pending) | Elastic state transitions, waveform concepts and expressive accents; subsequently toned down. |
-| [V10.5 — Live Island](Classic-X-10.5-Live-Island.mp4) | Material-inspired colours and status transitions for selection, editing and AI. |
-| [Island ideas](Classic-X-Island-Ideas.mp4) | Earlier exploration of the contextual island. |
-| [Motion concept](Classic-X-Motion-Concept.mp4) | Early motion design inspiration. |
+| ![Living Island elastic transitions](Classic-X-10.6-Living-Island.gif) | ![Frost, Hairline, Dock, and Reveal variations](Rambler-Four-Designs.gif) |
+| [Full original video](Classic-X-10.6-Living-Island.mp4) | [Full original video](Rambler-Four-Designs.mp4) |
+
+| **Island concepts** | **Motion concept** |
+| --- | --- |
+| ![Original Island concepts](Classic-X-Island-Ideas.gif) | ![Early motion concept](Classic-X-Motion-Concept.gif) |
+| [Full original video](Classic-X-Island-Ideas.mp4) | [Full original video](Classic-X-Motion-Concept.mp4) |
 
 ## An interaction walkthrough
 

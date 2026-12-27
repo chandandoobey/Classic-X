@@ -1,0 +1,12 @@
+*.apk
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*Signing*
+*password*
+*Recovery*.zip
+*settings-backup*
+*.zip.00*
+.env
